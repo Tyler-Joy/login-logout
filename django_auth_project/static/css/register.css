@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 30px 18px; font-family: Arial, sans-serif; color: #202b2a; background: linear-gradient(145deg, #e4f7f1, #f7fbfa); }
+.register-card { width: min(100%, 510px); padding: 38px 42px; background: white; border-radius: 20px; box-shadow: 0 18px 55px #174c3b17; }
+.eyebrow { margin: 0 0 9px; color: #16866b; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 0; font-size: 29px; }
+.subtitle { margin: 10px 0 24px; color: #778681; }
+form { display: grid; gap: 13px; }
+.field { display: grid; gap: 6px; }
+label { font-size: 13px; font-weight: 700; }
+input { width: 100%; padding: 12px 13px; border: 1px solid #d9e6e1; border-radius: 9px; font-size: 14px; outline: none; }
+input:focus { border-color: #16866b; box-shadow: 0 0 0 3px #16866b16; }
+.help { color: #87938e; font-size: 11px; line-height: 1.4; }
+.help ul { margin: 5px 0; padding-left: 18px; }
+.error { color: #b52c39; font-size: 12px; }
+button { margin-top: 8px; padding: 14px; border: 0; border-radius: 9px; color: white; background: #16866b; font-size: 15px; font-weight: 700; cursor: pointer; }
+button:hover { background: #106c56; }
+.bottom-link { margin: 22px 0 0; text-align: center; color: #778681; font-size: 14px; }
+a { color: #16866b; font-weight: 700; text-decoration: none; }
+@media (max-width: 480px) { .register-card { padding: 30px 22px; } }

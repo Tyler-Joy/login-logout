@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In | My Website</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+    <main class="auth-card">
+        <div class="brand-mark">MW</div>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Log in to your account</h1>
+        <p class="subtitle">Enter your details to continue.</p>
+
+        {% if form.errors %}
+            <div class="error-message">Your username or password was incorrect. Please try again.</div>
+        {% endif %}
+
+        <form method="post">
+            {% csrf_token %}
+            <label for="{{ form.username.id_for_label }}">Username</label>
+            {{ form.username }}
+            <label for="{{ form.password.id_for_label }}">Password</label>
+            {{ form.password }}
+            <input type="hidden" name="next" value="{{ next }}">
+            <button type="submit">Log In</button>
+        </form>
+        <p class="bottom-link">Don't have an account? <a href="{% url 'register' %}">Create one</a></p>
+    </main>
+</body>
+</html>

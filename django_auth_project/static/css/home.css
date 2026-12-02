@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: Arial, sans-serif; color: #19243a; background: #f4f6fb; }
+.navbar { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 0 7%; background: #17264b; color: white; box-shadow: 0 4px 18px #17264b20; }
+.logo { color: white; font-size: 14px; font-weight: 900; letter-spacing: 2px; text-decoration: none; }
+.nav-right { display: flex; align-items: center; gap: 22px; }
+.welcome { color: #d8e0f5; font-size: 14px; }
+.nav-right form { margin: 0; }
+.logout-button { padding: 10px 17px; border: 1px solid #ffffff65; border-radius: 8px; color: white; background: transparent; font-weight: 700; cursor: pointer; }
+.logout-button:hover { color: #17264b; background: white; }
+.hero { position: relative; display: flex; align-items: center; min-height: calc(100vh - 76px); overflow: hidden; padding: 8%; background: radial-gradient(circle at 85% 25%, #dce5ff 0, transparent 30%), #f4f6fb; }
+.hero-content { position: relative; z-index: 1; max-width: 650px; }
+.eyebrow { color: #526ed0; font-size: 11px; font-weight: 800; letter-spacing: 2.5px; }
+h1 { margin: 14px 0; font-size: clamp(36px, 6vw, 62px); line-height: 1.08; }
+.description { max-width: 550px; color: #68748d; font-size: 18px; line-height: 1.7; }
+.status-card { display: inline-flex; align-items: center; gap: 10px; margin-top: 24px; padding: 13px 17px; border: 1px solid #dce5f4; border-radius: 12px; color: #40506e; background: white; font-size: 13px; }
+.status-dot { width: 9px; height: 9px; border-radius: 50%; background: #21ad78; box-shadow: 0 0 0 4px #21ad7820; }
+.hero-decoration { position: absolute; right: 12%; top: 18%; color: #d0daf8; font-size: clamp(150px, 28vw, 360px); }
+@media (max-width: 560px) { .navbar { padding: 0 18px; } .nav-right { gap: 10px; } .welcome { display: none; } .hero { padding: 10% 7%; } }
